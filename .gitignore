@@ -10,3 +10,4 @@ data/1_raw/*
 /data/4_evaluation/*
 /custom/__pycache__/*
 /old/.ipynb_checkpoints/*
+.extra
